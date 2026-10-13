@@ -75,6 +75,14 @@
     margin:20px 0 0;line-height:1.5;
   }
   .hero .lead b{color:var(--ink);font-weight:600}
+  .open-to{display:flex;gap:12px;align-items:flex-start;margin:24px 0 0;padding:14px 18px;max-width:46ch;
+    border:1px solid rgba(199,145,65,.45);background:rgba(199,145,65,.08);border-radius:3px}
+  .open-to .pulse{flex:0 0 auto;width:9px;height:9px;margin-top:7px;border-radius:50%;background:var(--signal);
+    box-shadow:0 0 0 0 rgba(199,145,65,.6);animation:pulse 2s ease-out infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 9px rgba(199,145,65,0)}100%{box-shadow:0 0 0 0 rgba(199,145,65,0)}}
+  .open-to p{margin:0;font-size:15px;line-height:1.5;color:#d9d4e2}
+  .open-to b{color:var(--ink);font-weight:600}
+  .open-to .label{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--signal);font-weight:700;margin-bottom:4px}
   .cta-row{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin-top:26px}
   .btn{
     display:inline-flex;align-items:center;gap:9px;
@@ -244,6 +252,7 @@
   @media(prefers-reduced-motion:reduce){
     .reveal{opacity:1;transform:none;transition:none}
     .bars span{animation:none;transform:scaleY(1)}
+    .open-to .pulse{animation:none}
     html{scroll-behavior:auto}
   }
 </style>
@@ -260,6 +269,10 @@
         <span class="eyebrow">Communication &amp; Employer Brand Lead · Muse Group</span>
         <h1>Communication is a business function.<span class="em">So I measure it.</span></h1>
         <p class="lead">Internal comms, employer brand and change for <b>Muse Group</b>, home to MuseScore, Audacity and Ultimate Guitar, used by <b>400M+ people</b>. I tie every initiative to an outcome, and a number.</p>
+        <div class="open-to">
+          <span class="pulse" aria-hidden="true"></span>
+          <p><span class="label">Open to</span>Interesting job opportunities in <b>strategic communication</b>, and invitations to <b>speak</b> at conferences, panels and podcasts.</p>
+        </div>
         <div class="cta-row">
           <a class="btn" href="https://www.linkedin.com/in/glebovskayamarina/" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
